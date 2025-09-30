@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Frontend Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">Frontend Academy</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Courses</h1>
+            <p>Choose the perfect course to start or advance your frontend development career</p>
+        </div>
+    </section>
+
+    <section class="courses">
+        <div class="container">
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-tag">Beginner</div>
+                    <h3>HTML & CSS Fundamentals</h3>
+                    <p>Learn the building blocks of web development. Master HTML structure and CSS styling.</p>
+                    <ul class="course-features">
+                        <li>6 weeks</li>
+                        <li>20+ projects</li>
+                        <li>Certificate included</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-price">$199</span>
+                        <button class="btn btn-small" onclick="handleEnroll('HTML & CSS Fundamentals')">Enroll</button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-tag">Beginner</div>
+                    <h3>JavaScript Essentials</h3>
+                    <p>Master JavaScript fundamentals, DOM manipulation, and modern ES6+ features.</p>
+                    <ul class="course-features">
+                        <li>8 weeks</li>
+                        <li>30+ projects</li>
+                        <li>Certificate included</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-price">$299</span>
+                        <button class="btn btn-small" onclick="handleEnroll('JavaScript Essentials')">Enroll</button>
+                    </div>
+                </div>
+
+                <div class="course-card featured">
+                    <div class="course-tag">Intermediate</div>
+                    <h3>React Development</h3>
+                    <p>Build dynamic web applications with React, hooks, and modern state management.</p>
+                    <ul class="course-features">
+                        <li>10 weeks</li>
+                        <li>15+ projects</li>
+                        <li>Certificate included</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-price">$399</span>
+                        <button class="btn btn-small" onclick="handleEnroll('React Development')">Enroll</button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-tag">Intermediate</div>
+                    <h3>Responsive Web Design</h3>
+                    <p>Create beautiful, mobile-first websites that work on any device.</p>
+                    <ul class="course-features">
+                        <li>6 weeks</li>
+                        <li>12+ projects</li>
+                        <li>Certificate included</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-price">$249</span>
+                        <button class="btn btn-small" onclick="handleEnroll('Responsive Web Design')">Enroll</button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-tag">Advanced</div>
+                    <h3>Advanced JavaScript & TypeScript</h3>
+                    <p>Deep dive into advanced concepts, design patterns, and TypeScript.</p>
+                    <ul class="course-features">
+                        <li>12 weeks</li>
+                        <li>25+ projects</li>
+                        <li>Certificate included</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-price">$449</span>
+                        <button class="btn btn-small" onclick="handleEnroll('Advanced JavaScript & TypeScript')">Enroll</button>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-tag">Advanced</div>
+                    <h3>Full Frontend Bootcamp</h3>
+                    <p>Complete frontend mastery from HTML basics to React and beyond.</p>
+                    <ul class="course-features">
+                        <li>24 weeks</li>
+                        <li>50+ projects</li>
+                        <li>Certificate included</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-price">$999</span>
+                        <button class="btn btn-small" onclick="handleEnroll('Full Frontend Bootcamp')">Enroll</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Frontend Academy</h3>
+                    <p>Empowering the next generation of web developers</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: info@frontendacademy.com</li>
+                        <li>Phone: (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Frontend Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
